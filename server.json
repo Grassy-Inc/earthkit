@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.earthkit/earthkit",
+  "title": "Earth Kit by Grassy",
+  "description": "Hiking trails, ski areas and golf courses: maps, climb, conditions, GPX files. Pay per call.",
+  "version": "1.0.0",
+  "websiteUrl": "https://earthkit.dev",
+  "repository": { "url": "https://github.com/Grassy-Inc/earthkit", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.earthkit.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Earth Kit API key (ek_live_...). Get one at https://earthkit.dev/login?start=1. Prepaid credit, billed per call.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

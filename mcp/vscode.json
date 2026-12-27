@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "earthkit-key", "description": "Earth Kit API key", "password": true }
+  ],
+  "servers": {
+    "earthkit": {
+      "type": "http",
+      "url": "https://api.earthkit.dev/mcp",
+      "headers": { "Authorization": "Bearer ${input:earthkit-key}" }
+    }
+  }
+}

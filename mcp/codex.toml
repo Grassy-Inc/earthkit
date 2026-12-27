@@ -1,0 +1,3 @@
+[mcp_servers.earthkit]
+url = "https://api.earthkit.dev/mcp"
+bearer_token_env_var = "EARTHKIT_API_KEY"
