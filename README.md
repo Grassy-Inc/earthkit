@@ -16,7 +16,7 @@ This repository holds setup snippets and small examples. The Earth Kit service i
 | Kit | What it knows | Where |
 | --- | --- | --- |
 | **TrailKit** | 192,000 hiking trails, 15,000 of them measured on a terrain model: climb and elevation profile, difficulty, way in, weather, snow, closures, avalanche bulletins, own routes, GPX, PDF maps and offline packages | 10 US states, Austria, Switzerland, Norway, New Zealand and Rhône-Alpes (France) |
-| **SkiKit** | 11,250 ski areas and 200,000 runs: length, vertical, steepness, lifts, GeoJSON maps and the mountain in 3D | 79 countries |
+| **SkiKit** | 11,250 ski areas and 200,000 runs: length, vertical, steepness, lifts, GeoJSON maps and the mountain in 3D | 79 countries and territories |
 | **GolfKit** | 30,000+ golf courses: scorecards, distances from where you stand, how holes climb and fall, greens in 3D, wind and tee times | 99 countries |
 
 Counted December 27, 2026. Golf answers come from [GolfKit](https://golfkit.dev), our golf API, at the same price. Earth Kit has accounts, keys and credit of its own: a GolfKit key does not work here.
