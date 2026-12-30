@@ -19,7 +19,7 @@ An object is read when it has `sport=climbing`, `ice_climbing`, `bouldering`, `v
 | artificial wall | pitches, playgrounds, towers and other built things outdoors |
 | crag, boulder or area, marked as assumed | cliffs, rocks, stones and relations with a climbing tag but no kind |
 
-Left out are high ropes courses, shops, offices and clubs, anchors, belays and abseil points, and disused places. The result has 451 records in Colorado and 2,906 in Switzerland.
+Left out are high ropes courses, shops, offices and clubs, anchors, belays and abseil points, and places tagged `disused:sport` or `abandoned:sport`. A place with `disused=yes` stays, and the record says that it has a limit that could not be read. The result has 451 records in Colorado and 2,906 in Switzerland.
 
 **Names for the search:** settlements, valleys, ridges, peaks, passes, huts, stations and similar places with all their name tags, states or cantons, counties, and named parks.
 
@@ -52,7 +52,7 @@ Only tags on a list of known ones are kept, and only when the value has the expe
 
 For each outdoor place the shortest way on mapped paths is worked out from up to three parking places and from the nearest road, up to 6 km:
 
-- Ways closed to walkers, motorways and trunk roads are not used. A way with a via ferrata grade is used only when a way without one is five times as long.
+- Ways closed to walkers, motorways and trunk roads are not used, unless the map says that one may walk there. A way with a via ferrata grade is used only when a way without one is five times as long.
 - The record gives the length, the minutes at 4.5 km/h on level ground, the hardest `sac_scale` on the way, ladders and cables, and the line.
 - When no path comes within 400 m of the place, no walk is given.
 - Toilets, water, huts, camp sites and stops nearby are listed with their distance.

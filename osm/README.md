@@ -2,7 +2,7 @@
 
 Earth Kit serves trails, places, ski areas, runs, lifts, golf holes, climbs and more that are derived from OpenStreetMap. Under section 4.6(b) of the Open Database License 1.0 (ODbL), Grassy publishes here how each kit changes the OpenStreetMap database, with a file of the changes made by hand. All of it is free to download.
 
-The pages on BikeKit, PaddleKit, CampKit, FishKit, ClimbKit and GalaxyKit describe in the same way how the data of these kits is made. For BikeKit, PaddleKit, CampKit and GalaxyKit there is also a file for each region with the values that come from another source and stand in a record made from OpenStreetMap. Results that are calculated from both, such as the final answer whether a ride is open to bikes, are not in the files; the pages say how they are calculated. Names that can be those of private people are left out, and the pages say how many. The files are renewed when the data of a kit are renewed.
+The pages on BikeKit, PaddleKit, CampKit, FishKit, ClimbKit and GalaxyKit describe in the same way how the data of these kits is made. For BikeKit, PaddleKit, CampKit and GalaxyKit there is also a file for each region with the values that come from another source and stand in a record made from OpenStreetMap. Results that are calculated from both, such as the final answer whether a ride is open to bikes, are not in the files; the pages say how they are calculated. Names that can be those of private people are left out, and the pages say how many, or that such texts are never passed on. The files are renewed when the data of a kit are renewed.
 
 | Kit | Method | Changes made by hand | Values from other sources |
 | --- | --- | --- | --- |

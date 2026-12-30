@@ -28,7 +28,7 @@ An object mapped as an area becomes a point inside it. Positions are rounded to 
 ## 3. Facts taken from the tags
 
 - **Name, further names, website, Wikidata number, elevation** (-430 to 9,000 m), as tagged.
-- **Operator**, as tagged, only where a word in it shows that it is an organization. One that may be a person's name is left out.
+- **Operator**, as tagged, only where a word in it shows that it is an organization. One that may be a person's name is left out (12 in California, 7 in Andalusia).
 - **Does an observatory look at the sky?** Read from `observatory:type`, `telescope:type` and from words in the name, description and operator: `yes`, `radio`, `no` (birds, weather, sea, earthquakes) or `not_stated`.
 
 ## 4. Limits
@@ -48,7 +48,7 @@ The map can close a place or raise a doubt. It is never taken as proof that a pl
 | Source | What it adds to a record from the map | License |
 | --- | --- | --- |
 | [National Park Service](https://www.nps.gov/aboutus/disclaimer.htm) | what the park says about nights, for the places inside Yosemite, Death Valley and Joshua Tree | US public domain |
-| [International Dark Sky Places, GFZ Potsdam](https://doi.org/10.5880/GFZ.1.4.2024.005) | the ids of the certified places whose approximate border contains the place | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [International Dark Sky Places 2024, Spinner et al., GFZ Potsdam](https://doi.org/10.5880/GFZ.1.4.2024.005) | the ids of the certified places whose approximate border contains the place | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 **Night access** was read by a person from the parks' web pages on December 28, 2026, and typed in:
 
