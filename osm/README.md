@@ -17,7 +17,7 @@ The pages on BikeKit, PaddleKit, CampKit, FishKit, ClimbKit, GalaxyKit, SurfKit,
 | GalaxyKit (places to watch the night sky) | [stargazing.md](stargazing.md) | none, see the page | [California](galaxykit-additions-california.ndjson.gz), [Andalusia](galaxykit-additions-andalucia.ndjson.gz) (none so far) |
 | SurfKit (beaches and surf spots) | [surf.md](surf.md) | none, see the page | [California](surfkit-additions-california.ndjson.gz), [Mainland Portugal](surfkit-additions-portugal.ndjson.gz) (none so far) |
 | DiveKit (dive sites and wrecks) | [dive.md](dive.md) | none, see the page | [Florida](divekit-additions-florida.ndjson.gz), [South-west England](divekit-additions-south-west-england.ndjson.gz) |
-| ParkingKit (car parks and city borders) | [parking.md](parking.md) | none, see the page | none in these records, see the page |
+| ParkingKit (car parks, city and country borders) | [parking.md](parking.md) | none, see the page | none in these records, see the page |
 | HuntKit (place names and park outlines) | [hunting.md](hunting.md) | none, see the page | none in these records, see the page |
 | TransportKit (public transport stops) | [transit-stops.md](transit-stops.md) | none, see the page | [Switzerland](transportkit-switzerland-stops.ndjson.gz) |
 

@@ -1,11 +1,13 @@
-# How Grassy derives car parks and city borders from OpenStreetMap
+# How Grassy derives car parks and borders from OpenStreetMap
 
-Under section 4.6(b) of the Open Database License 1.0 (ODbL), this document describes how Grassy builds ParkingKit's OpenStreetMap-derived car parks, city borders and place names. It sets out the method of the alterations to the OpenStreetMap database.
+Under section 4.6(b) of the Open Database License 1.0 (ODbL), this document describes how Grassy builds ParkingKit's OpenStreetMap-derived car parks, city and country borders and place names. It sets out the method of the alterations to the OpenStreetMap database.
 
 - **Source:** OpenStreetMap. © OpenStreetMap contributors, available under the ODbL 1.0: https://www.openstreetmap.org/copyright
 - **Snapshot:** read through the Overpass server of [private.coffee](https://overpass.private.coffee/), with map data of December 29, 2026. The oldest parts are of 05:09:36Z (New York), 05:30:49Z (Washington DC), 05:32:49Z (San Francisco) and 05:42:08Z (the Dutch cities). Older states of the map can be rebuilt from the full-history planet at https://planet.openstreetmap.org/.
 - **License of the result:** ODbL 1.0.
 - **Provenance:** a car park has an id of `osm-` plus `n` (node), `w` (way) or `r` (relation) and the number, and the date of the map. Borders come from the relations in the table below. The place names carry no id.
+
+Sections 1 to 3 are about the six cities; section 4 is about whole countries.
 
 ## 1. Selection
 
@@ -54,6 +56,27 @@ These are statements of mappers. They do not say that anybody may park there, an
 ## 3. Values from other sources and manual alterations
 
 **None.** Every value in a record made from the map comes from the map, so there is no file of added values. No tag, name or position was changed by hand. Mistakes in the map are best fixed in OpenStreetMap itself.
+
+## 4. Whole countries: Switzerland, New Zealand and Rwanda
+
+- **Source:** the country extracts of [Geofabrik](https://download.geofabrik.de/) (`switzerland`, `new-zealand`, `rwanda`), made from OpenStreetMap. © OpenStreetMap contributors, ODbL 1.0.
+- **Snapshot:** map data of December 27, 2026, 21:21:36Z (Switzerland and New Zealand) and of January 1, 2027 (Rwanda). Older states can be rebuilt from the full-history planet named above.
+- **License of the result:** ODbL 1.0.
+
+| | Switzerland | New Zealand | Rwanda |
+| --- | --- | --- | --- |
+| Car parks | 55,814 | 20,083 | 302 |
+| Names | 10,199 | 2,855 | 597 |
+| Left out: parking along a street | 28,893 | 5,988 | 6 |
+| Left out: closed to the public | 20,660 | 3,090 | 9 |
+
+The changes made to the map:
+
+- **Border:** the `boundary=administrative` relation of the country, found by its `ISO3166-1` code, as the extract holds it. Its outer and inner ways are kept, not simplified.
+- **Selection:** as in section 1, but over the whole extract instead of boxes. What lies outside the border belongs to a neighbor and is dropped, not marked (1,304 objects in the Swiss extract and 176 in the Rwandan one, counted before the other filters).
+- **Car parks:** as in section 2, with the same tags, left-out kinds and rules. No car park has a city or a near city. Its id ends with `@` and the country code (`osm-w…@ch`). The English name (`name:en`) is kept beside the name when the two differ.
+- **Names for the search:** as in section 1, inside the country's border, with name, kind, position and English name.
+- **Manual alterations:** none. **Values from other sources:** none in these records.
 
 ## What is not included
 
